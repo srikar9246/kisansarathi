@@ -1,0 +1,8 @@
+{
+  "name": "Kisan Sarathi",
+  "description": "A futuristic eco-tech platform for modern farmers featuring AI-driven crop prediction, weather analysis, and a digital agricultural marketplace with a stunning glassmorphic interface.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
